@@ -157,6 +157,7 @@ pub async fn fetch_commit_messages(n: usize) -> Result<Vec<String>> {
     let symbol_resolver = SymbolResolver::new(repo.as_ref(), &extensions);
     let resolved = ancestors_expr
         .resolve_user_expression(repo.as_ref(), &symbol_resolver)
+        .await
         .wrap_err("Failed to resolve revset expression")?;
 
     let revset = resolved.evaluate().wrap_err("Failed to evaluate revset")?;
@@ -420,6 +421,7 @@ pub async fn commit_at(message: &str, cwd: &Path, paths: &[String]) -> Result<Co
     // Rewrite the WC commit with the snapshotted tree and the new description
     let new_commit = repo
         .rewrite_commit(&wc_commit)
+        .await
         .set_tree(commit_tree)
         .set_description(message)
         .write()
