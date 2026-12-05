@@ -795,7 +795,7 @@ dependencies = [
  "gix-filter",
  "gix-fs",
  "gix-glob",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-ignore",
  "gix-index",
@@ -897,7 +897,7 @@ dependencies = [
  "bstr",
  "gix-chunk",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "memmap2",
  "nonempty",
 ]
@@ -959,7 +959,7 @@ dependencies = [
  "gix-error",
  "gix-filter",
  "gix-fs",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-imara-diff",
  "gix-object",
  "gix-path",
@@ -1004,7 +1004,7 @@ dependencies = [
  "gix-attributes",
  "gix-command",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-object",
  "gix-packetline",
  "gix-path",
@@ -1057,12 +1057,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "gix-hash"
+version = "0.29.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2b6253d384423a2240f1098c2fefe11d44191c1668e94546f6f727f4afc6b8b3"
+dependencies = [
+ "faster-hex 2.1.0",
+ "gix-error",
+ "gix-macros",
+ "gix-utils",
+]
+
+[[package]]
 name = "gix-hashtable"
 version = "0.18.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2f66822aee11ccb28d6a2e63b587254e578fb52a138bd5806b58d8560125592b"
 dependencies = [
- "gix-hash",
+ "gix-hash 0.28.1",
  "hashbrown 0.17.2",
  "parking_lot 0.12.5",
 ]
@@ -1103,7 +1115,7 @@ dependencies = [
  "gix-bitmap",
  "gix-error",
  "gix-fs",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-lock",
  "gix-object",
  "gix-parallel",
@@ -1149,7 +1161,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8473688f2262f4364f521b39ce2a5dbe94494f327fc19c945318d7aff580952e"
 dependencies = [
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-object",
 ]
 
@@ -1164,7 +1176,7 @@ dependencies = [
  "gix-command",
  "gix-date",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-path",
  "gix-tempfile",
@@ -1184,7 +1196,7 @@ dependencies = [
  "crc32fast",
  "gix-error",
  "gix-fs",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-object",
  "gix-pack",
@@ -1210,7 +1222,7 @@ dependencies = [
  "crossbeam-deque",
  "gix-chunk",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-object",
  "gix-parallel",
@@ -1284,7 +1296,7 @@ dependencies = [
  "bstr",
  "gix-date",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-macros",
  "gix-ref",
  "gix-shallow",
@@ -1313,7 +1325,7 @@ dependencies = [
  "gix-actor",
  "gix-error",
  "gix-fs",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-lock",
  "gix-object",
  "gix-parallel",
@@ -1332,7 +1344,7 @@ checksum = "2569309da6fdc230973cf5b846508154c0e813fda60f2b2da768cc5655ed312c"
 dependencies = [
  "bstr",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-validate",
  "smallvec",
 ]
@@ -1347,7 +1359,7 @@ dependencies = [
  "gix-commitgraph",
  "gix-date",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-object",
  "gix-revwalk",
  "nonempty",
@@ -1362,7 +1374,7 @@ dependencies = [
  "gix-commitgraph",
  "gix-date",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-object",
  "smallvec",
@@ -1388,7 +1400,7 @@ checksum = "1d805949578724b5164c90ec6d19567832ccaa5ba8a3fe26f7befc52007e2407"
 dependencies = [
  "bstr",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-lock",
  "nonempty",
 ]
@@ -1456,7 +1468,7 @@ dependencies = [
  "gix-commitgraph",
  "gix-date",
  "gix-error",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-hashtable",
  "gix-object",
  "gix-revwalk",
@@ -1512,7 +1524,7 @@ dependencies = [
  "gix-error",
  "gix-fs",
  "gix-glob",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-ignore",
  "gix-index",
  "gix-object",
@@ -1530,7 +1542,7 @@ dependencies = [
  "gix-error",
  "gix-filter",
  "gix-fs",
- "gix-hash",
+ "gix-hash 0.28.1",
  "gix-object",
  "gix-parallel",
  "gix-path",
@@ -1801,7 +1813,7 @@ dependencies = [
  "color-eyre",
  "dunce",
  "futures",
- "gix-hash",
+ "gix-hash 0.29.0",
  "inquire",
  "jj-lib",
  "tempfile",
